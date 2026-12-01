@@ -1,0 +1,32 @@
+{
+  "SD": {
+    "n": 36006,
+    "failures": 13824,
+    "rate": 0.3839360106648892,
+    "auc_position": 0.4913123352225862,
+    "runs": 15986,
+    "expected_runs_if_shuffled": 17033.93717713714,
+    "failure_rate_first_10pct_rows": 0.39416666666666667,
+    "lag1_autocorr": 0.06149512811725268
+  },
+  "DS": {
+    "n": 33530,
+    "failures": 1050,
+    "rate": 0.031315240083507306,
+    "auc_position": 0.733133122214403,
+    "runs": 2090,
+    "expected_runs_if_shuffled": 2035.2379958246347,
+    "failure_rate_first_10pct_rows": 0.014912019087384432,
+    "lag1_autocorr": -0.027394568648249476
+  },
+  "TR": {
+    "n": 13956,
+    "failures": 776,
+    "rate": 0.055603324734881054,
+    "auc_position": 0.4987741110398448,
+    "runs": 1315,
+    "expected_runs_if_shuffled": 1466.7036400114646,
+    "failure_rate_first_10pct_rows": 0.007885304659498209,
+    "lag1_autocorr": 0.10349847813179852
+  }
+}

@@ -1,0 +1,7 @@
+tool,component,channel,mr0,violations,trials,rate,wilson_lo,wilson_hi
+SDC-Scissor (EMSE 2023),"CostEffectivenessEvaluator (5 classifiers, N=201)",MR1 post-exec duration,pass (50/50),0,500,0.0,0.0,0.007624340461552241
+SDC-Scissor (EMSE 2023),"CostEffectivenessEvaluator (5 classifiers, N=201)",MR1 extra telemetry col,pass (50/50),0,500,0.0,0.0,0.007624340461552241
+SDC-Scissor (EMSE 2023),"CostEffectivenessEvaluator (5 classifiers, N=201)",MR1 test-set safety label,pass (50/50),0,500,0.0,0.0,0.007624340461552241
+Coverage-Guided Prioritization (SANER 2026),"RoadAnalyzer.prioritize_selected_roads (SensoDat a2, N=973)",MR1 same-run failed_road_ids,pass (10/10),100,100,1.0,0.9630065017930143,1.0
+Coverage-Guided Prioritization (SANER 2026),"End-to-end clustering+reduction+ranking (5x60 roads, label blocked)",MR1 same-run dynamic telemetry CSV,"pass (50/50, control)",100,100,1.0,0.9630065017930143,1.0
+Coverage-Guided Prioritization (SANER 2026),End-to-end pure pre-execution geometry (control),MR1 same-run dynamic telemetry CSV,"pass (50/50, control)",0,50,0.0,0.0,0.07134759913335872

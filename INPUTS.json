@@ -1,0 +1,8 @@
+{
+  "sensodat.npz": "02ceaf661d50dd0a76da94083eed0d3aa7ad02dde141733c3075daaace35be84",
+  "deepscenario.npz": "b520b26298db7887266a9f46f63f81405872a6c6921976cf2ac29cbe10340103",
+  "deepscenario_features_clean.npz": "a75390122d473222c0e14b361101e3d1e150a628295314bb3dd86c728677fbea",
+  "travel.npz": "ba4cfba744eaaf2f8f2b93ea03d4715265262befc979d9ea33c98c352a48a8d0",
+  "travel_duration_aligned.npz": "ffb27b53c59d49d98691dc77ff6ada325289cadc851d9b74980197211805945a",
+  "sensodat_road_features.npz": "8f191035a0ada50d7eb6e5496c35197d7bdd0980564459ff4b13fa01ac890443"
+}
